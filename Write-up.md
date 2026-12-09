@@ -5,4 +5,9 @@ Along with a Proof-of-concept video that showcases the complete flow of the lab 
 
 ## Link to the Write-up report : 
 
-[file:///C:/Users/honey/AppData/Local/Temp/0a448990-eeda-4d83-90b9-5bd7d087daeb_ShahadMukhtarMukadam_CometLogistics.zip.aeb/home/kali/ShahadMukhtarMukadam_CometLogistics/Comet_Logistics_Offensive_Challenge_Writeup.pdf]
+[Comet_Logistics_Offensive_Challenge_Writeup.pdf](https://github.com/user-attachments/files/36096131/Comet_Logistics_Offensive_Challenge_Writeup.pdf)
+
+## Proof-Of-Concept Video :
+
+
+
