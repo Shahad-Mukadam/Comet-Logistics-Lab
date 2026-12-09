@@ -1,3 +1,5 @@
+
+
 # Write-up Report For Comet-Logistics-Lab
 
 The given below *PDF* includes a complete formal writeup for the Comet-Logistics virtual lab.
@@ -9,5 +11,5 @@ Along with a Proof-of-concept video that showcases the complete flow of the lab 
 
 ## Proof-Of-Concept Video :
 
-
+[Comet-Logistics Proof-of-Concept](https://youtu.be/Kedd0tPqXMU)
 
